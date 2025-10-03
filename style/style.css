@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Cossette+Titre:wght@400;700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Lexend+Deca:wght@100..900&family=Macondo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cossette+Titre:wght@400;700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Lexend+Deca:wght@100..900&family=Macondo&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(0, 0%, 95%);
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.out {
+    width: 350px;
+    height: 580px;
+}
+
+.box {
+    margin: 4rem;
+    position: relative;
+}
+
+.sedans {
+    background-color: hsl(31, 77%, 52%);
+    border-radius: 10px 10px 0 0;
+}
+
+.suvs {
+    background-color: hsl(184, 100%, 22%);
+}
+
+.luxury {
+    background-color: hsl(179, 100%, 13%);
+    border-radius: 0 0 10px 10px;
+}
+
+.sedans a {
+    color: hsl(31, 77%, 52%);
+}
+
+.suvs a {
+    color: hsl(184, 100%, 22%);
+}
+
+.luxury a {
+    color: hsl(184, 100%, 22%);
+}
+
+.sedans a:hover {
+    color: white;
+    background-color: hsl(31, 77%, 52%);
+}
+
+.suvs a:hover {
+    color: white;
+    background-color: hsl(184, 100%, 22%);
+}
+
+.luxury a:hover {
+    color: white;
+    background-color: hsl(184, 100%, 22%);
+}
+
+h1 {
+    color: hsl(0, 0%, 95%);
+    margin-top: 1.5rem;
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p {
+    color: hsla(0, 0%, 100%, 0.75);
+    margin-top: 2rem;
+    font-size: 2.5ch;
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+a {
+    background-color: hsl(0, 0%, 95%);
+    display: block;
+    margin-top: 5rem;
+    width: 160px;
+    text-align: center;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;
+    border: 2px solid hsl(0, 0%, 95%);
+}
+
+@media screen and (min-width: 376px) {
+    body {
+        flex-direction: row;
+    }
+
+    .sedans {
+        border-radius: 10px 0 0 10px;
+    }
+
+    .luxury {
+        border-radius: 0 10px 10px 0;
+    }
+}
